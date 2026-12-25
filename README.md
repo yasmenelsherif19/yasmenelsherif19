@@ -24,7 +24,7 @@ I'm passionate about technology and software development, and I'm continuously l
 
 ## 🚀 Projects
 - **LabWise** – Academic project.
-- ** Online Shopping System
+-  Online Shopping System
 - **Flyrank ML Internship** – Learning and practice repository.
 
 ## 🎯 My Goal
