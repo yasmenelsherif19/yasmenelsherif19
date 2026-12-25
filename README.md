@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Yasmen 👋
 
-<!--
-**yasmenelsherif19/yasmenelsherif19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+I'm passionate about technology and software development, and I'm continuously learning and building my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Interests
+- Front-End Development
+- Full-Stack Development
+- Artificial Intelligence (AI)
+- Software Development
+
+## 🛠️ Technical Skills
+- C++
+- SQL (Basics)
+- Technical Documentation
+- Programming Fundamentals
+
+## 📚 Currently Learning
+- Web Development
+- Front-End Technologies
+- Full-Stack Development
+- Artificial Intelligence
+
+## 🚀 Projects
+- **LabWise** – Academic project.
+- ** Online Shopping System
+- **Flyrank ML Internship** – Learning and practice repository.
+
+## 🎯 My Goal
+To grow as a software developer, gain practical experience, and build useful technology projects.
+
+Thanks for visiting my profile! 😊
